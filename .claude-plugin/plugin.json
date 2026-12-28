@@ -1,0 +1,12 @@
+{
+  "name": "dinner-button",
+  "displayName": "Dinner Button",
+  "version": "0.1.1",
+  "description": "Price your grocery list at your King Soopers or other Kroger-family store, plan dinners from what is in your kitchen, and fill the store cart after you say yes. Uses your Dinner Button account.",
+  "author": { "name": "StandWatch LLC", "url": "https://dinnerbutton.com" },
+  "homepage": "https://dinnerbutton.com/agents",
+  "repository": "https://github.com/standwatch/dinner-button-plugin",
+  "license": "MIT",
+  "keywords": ["groceries", "meal planning", "dinner", "pantry", "shopping list", "kroger", "king soopers", "recipes"],
+  "privacyPolicyUrl": "https://dinnerbutton.com/privacy"
+}

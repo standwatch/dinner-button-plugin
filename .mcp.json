@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "dinner-button": { "type": "http", "url": "https://dinnerbutton.com/api/mcp" }
+  }
+}
