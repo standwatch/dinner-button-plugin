@@ -8,5 +8,6 @@
   "repository": "https://github.com/standwatch/dinner-button-plugin",
   "license": "MIT",
   "keywords": ["groceries", "meal planning", "dinner", "pantry", "shopping list", "kroger", "king soopers", "recipes"],
+  "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://dinnerbutton.com/privacy"
 }
